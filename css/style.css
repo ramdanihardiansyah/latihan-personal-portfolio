@@ -1,0 +1,163 @@
+/* =========================
+   1. VARIABEL
+   ========================= */
+:root {
+  --warna-utama: #2563eb;
+  --warna-aksen: #f59e0b;
+  --warna-latar: #f8fafc;
+  --warna-teks: #1e293b;
+  --warna-teks-redup: #64748b;
+}
+
+/* =========================
+   2. RESET
+   ========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* =========================
+   3. BASE (body dan tipografi)
+   ========================= */
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--warna-teks);
+  background-color: var(--warna-latar);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+h4 {
+  font-size: 1.125rem;
+}
+
+h5 {
+  font-size: 1rem;
+}
+
+h6 {
+  font-size: 0.875rem;
+}
+
+a {
+  color: var(--warna-utama);
+}
+
+/* =========================
+   4. LAYOUT (header, main, section, footer)
+   ========================= */
+header {
+  padding: 2rem 1rem;
+  color: #ffffff;
+  background-color: var(--warna-utama);
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+main {
+  padding: 1rem 0;
+}
+
+section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+footer {
+  padding: 1.5rem 1rem;
+  color: #ffffff;
+  background-color: var(--warna-utama);
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* =========================
+   5. KOMPONEN (tombol, navigasi, foto)
+   ========================= */
+.tombol {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  background-color: var(--warna-utama);
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.tombol:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.foto-profil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+figure {
+  margin: 0 0 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+}
