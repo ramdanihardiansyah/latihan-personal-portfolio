@@ -1,0 +1,57 @@
+p {
+    color: #353232
+}
+
+.sorot {
+    background-color: #fef9c3;
+}
+
+#belajar {
+    margin-top: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+.daftar-skill > li {
+    margin-bottom: 0.5rem;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+p.sorot {
+    font-weight: bold;
+}
+
+a:hover {            /* kursor di atas tautan */
+  color: tomato;
+}
+
+a:focus {            /* difokus lewat keyboard (Tab) */
+  outline: 2px solid tomato;
+}
+
+li:first-child {     /* anak pertama dari induknya */
+  font-weight: bold;
+  color: blue;
+}
+
+li:nth-child(2) {    /* anak kedua */
+  color: green;
+}
+
+h2 {
+    border-bottom: 2px solid #ddd;
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #f3f4f6;
+    font-size: 0.875rem;
+}
