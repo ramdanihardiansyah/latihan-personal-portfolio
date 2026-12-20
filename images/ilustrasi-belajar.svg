@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi belajar pemrograman</title>
+  <desc id="description">Seseorang duduk di depan laptop dengan simbol kode di layar.</desc>
+  <rect width="480" height="320" rx="24" fill="#e8f1ff"/>
+  <circle cx="375" cy="85" r="38" fill="#ffd166"/>
+  <rect x="62" y="70" width="245" height="158" rx="12" fill="#1f2937"/>
+  <rect x="76" y="84" width="217" height="130" rx="6" fill="#dbeafe"/>
+  <path d="M111 124l22 22-22 22m42-44h38" fill="none" stroke="#2563eb" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="228" width="290" height="18" rx="9" fill="#94a3b8"/>
+  <circle cx="184" cy="188" r="42" fill="#f4b183"/>
+  <path d="M142 181c4-52 77-52 84 2-17-11-30-14-42-14-16 0-29 4-42 12z" fill="#334155"/>
+  <path d="M148 202c12 23 60 23 72 0v78H148z" fill="#2563eb"/>
+  <path d="M170 207h28l10 73h-48z" fill="#f4b183"/>
+  <rect x="330" y="152" width="96" height="96" rx="48" fill="#a7f3d0"/>
+  <path d="M378 184v32m-16-16h32" stroke="#047857" stroke-width="10" stroke-linecap="round"/>
+</svg>
