@@ -27,6 +27,9 @@ body {
   line-height: 1.6;
   color: var(--warna-teks);
   background-color: var(--warna-latar);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 h1,
@@ -71,19 +74,29 @@ a {
 /* =========================
    4. LAYOUT (header, main, section, footer)
    ========================= */
-header {
-  padding: 2rem 1rem;
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
   color: #ffffff;
   background-color: var(--warna-utama);
-  text-align: center;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-end;
   gap: 1rem;
-  margin: 1.5rem 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -101,6 +114,7 @@ nav a:hover {
 
 main {
   padding: 1rem 0;
+  flex: 1;
 }
 
 section {
@@ -110,13 +124,84 @@ section {
 }
 
 footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
   padding: 1.5rem 1rem;
   color: #ffffff;
   background-color: var(--warna-utama);
-  text-align: center;
 }
 
 footer p {
+  margin: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.hero {
+  max-width: 1000px;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero figure {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-label {
+  margin: 0 0 0.5rem;
+  color: var(--warna-utama);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.skills-section {
+  max-width: 1000px;
+}
+
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skill-card {
+  flex: 1 1 250px;
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgb(15 23 42 / 8%);
+}
+
+.skill-card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--warna-utama);
+}
+
+.skill-card p {
   margin: 0;
 }
 
@@ -131,6 +216,7 @@ footer p {
   color: #ffffff;
   text-decoration: none;
   transition: 0.2s;
+  margin-top: 0.5rem;
 }
 
 .tombol:hover {
@@ -160,4 +246,29 @@ td {
   padding: 0.75rem;
   border: 1px solid #cbd5e1;
   text-align: left;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    align-items: flex-start;
+  }
+
+  nav ul {
+    max-width: 15rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .hero figure,
+  .hero-text {
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
 }

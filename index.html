@@ -8,10 +8,8 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Nama Saya</h1>
-    <p>Calon software engineer yang senang membangun solusi digital sederhana dan bermanfaat.</p>
-
+  <header class="navbar">
+    <a class="logo" href="#">RH Portfolio</a>
     <nav aria-label="Navigasi utama">
       <ul>
         <li><a href="#tentang">Tentang Saya</a></li>
@@ -24,8 +22,7 @@
   </header>
 
   <main>
-    <section id="tentang" aria-labelledby="tentang-heading">
-      <h2 id="tentang-heading">Tentang Saya</h2>
+    <section class="hero" id="tentang" aria-labelledby="tentang-heading">
       <figure>
         <img src="images/ilustrasi-belajar.svg"
              alt="Ilustrasi seseorang belajar pengembangan perangkat lunak di depan laptop"
@@ -33,19 +30,34 @@
              height="320"
              class="foto-profil">
       </figure>
-      <p>Saya memiliki latar belakang yang membuat saya tertarik pada teknologi, pemecahan masalah, dan proses belajar yang terukur.</p>
-      <p>Saya ingin menjadi software engineer karena saya senang mengubah ide menjadi aplikasi yang dapat digunakan orang lain untuk menyelesaikan masalah nyata.</p>
-      <p>Melalui pembelajaran rutin, latihan proyek, dan dokumentasi progres, saya sedang membangun fondasi teknis serta kebiasaan belajar yang konsisten.</p>
+      <div class="hero-text">
+        <p class="hero-label">Portofolio Pribadi</p>
+        <h1 id="tentang-heading">Ramdani Hardiansyah</h1>
+        <p class="tagline">Calon software engineer yang senang membangun solusi digital sederhana dan bermanfaat.</p>
+        <p>Saya tertarik pada teknologi, pemecahan masalah, dan proses belajar yang terukur.</p>
+      </div>
     </section>
 
-    <section id="belajar" aria-labelledby="belajar-heading">
+    <section class="skills-section" id="belajar" aria-labelledby="belajar-heading">
       <h2 id="belajar-heading">Yang Sedang Saya Pelajari</h2>
-      <ul>
-        <li>Dasar HTML, CSS, dan JavaScript</li>
-        <li>Algoritma dan struktur data dasar</li>
-        <li>Git dan GitHub untuk kolaborasi</li>
-        <li>Pengembangan aplikasi web responsif</li>
-      </ul>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <h3>HTML &amp; CSS</h3>
+          <p>Membangun struktur dan tampilan web responsif.</p>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Membuat interaksi dan logika aplikasi di browser.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Git &amp; GitHub</h3>
+          <p>Mengelola versi kode dan kolaborasi proyek.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Algoritma</h3>
+          <p>Memahami struktur data dan pemecahan masalah dasar.</p>
+        </article>
+      </div>
     </section>
 
     <section id="roadmap" aria-labelledby="roadmap-heading">
@@ -93,14 +105,18 @@
     <section id="kontak" aria-labelledby="kontak-heading">
       <h2 id="kontak-heading">Kontak</h2>
       <ul>
-        <li><a class="tombol" href="https://github.com/username" rel="noopener noreferrer">GitHub</a></li>
-        <li><a class="tombol" href="mailto:emailmu@example.com">emailmu@example.com</a></li>
+        <li><a class="tombol" href="https://github.com/ramdanihardiansyah" rel="noopener noreferrer">GitHub</a></li>
+        <li><a class="tombol" href="mailto:ramdani8hardiansyah@gmail.com">ramdani8hardiansyah@gmail.com</a></li>
       </ul>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Nama Saya</p>
+    <p>&copy; 2026 Ramdani Hardiansyah</p>
+    <nav class="social-links" aria-label="Tautan sosial">
+      <a href="https://github.com/ramdanihardiansyah" rel="noopener noreferrer">GitHub</a>
+      <a href="mailto:ramdani8hardiansyah@gmail.com">Email</a>
+    </nav>
   </footer>
 </body>
 </html>
